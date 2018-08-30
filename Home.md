@@ -1,4 +1,6 @@
 
+## From 
+   https://github.com/annotorious/annotorious
 ## Developers
 Annotorious makes heavy use of the Google Closure Library underneath the hood. This might take a little bit of getting used to if you haven't worked with this library before. But other than that, Annotorious is just plain old JavaScript.
 
