@@ -8,19 +8,22 @@ Note: the version of plovr I included in this repository is the October 2012 rel
 
 ## Hacking on Annotorious
 In the project directory, run
+***
+
 
 java -jar plovr/plovr.jar serve standalone.json
 
 This will serve the compiled Annotorious JavaScript code (standalone version) on an embedded server. Simply open test/image/index.html for an example page that uses it. Any change you make to the code will be effective immediately, as soon as you refresh the test page in your browser. If you want to hack on the OKFN Annotator plugin version of Annotorious, run
 
-java -jar plovr/plovr.jar serve okfn_plugin.json 
+  java -jar plovr/plovr.jar serve okfn_plugin.json 
 
 and open the OKFN Plugin test page test/okfn/image_okfn.html in your browser.
 
 ## Building Minified JavaScript
 To build the minified JavaScript for Annotorious (standalone version), run
 
-java -jar plovr/plovr.jar build standalone.json > annotorious.min.js
+   java -jar plovr/plovr.jar build standalone.json > annotorious.min.js
+
 To build the minified JavaScript for the Annotorious OKFN Annotator plugin, run
 
 java -jar plovr/plovr.jar build okfn_plugin.json > annotorious.okfn.js
